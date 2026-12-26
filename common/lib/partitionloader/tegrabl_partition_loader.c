@@ -44,7 +44,7 @@ tegrabl_error_t tegrabl_get_partition_name(tegrabl_binary_type_t bin_type,
 								[TEGRABL_GPT_MAX_PARTITION_NAME + 1] = {
 		[TEGRABL_BINARY_KERNEL] = {"boot"},
 		[TEGRABL_BINARY_KERNEL_DTB] = {"kernel-dtb"},
-		[TEGRABL_BINARY_KERNEL_DTBO] = {"kernel-dtbo"},
+		[TEGRABL_BINARY_KERNEL_DTBO] = {"dtbo"},
 		[TEGRABL_BINARY_RECOVERY_KERNEL] = {"recovery"},
 		[TEGRABL_BINARY_NCT] = {"NCT"},
 		[TEGRABL_BINARY_VENDOR_KERNEL] = {"vendor_boot"},
